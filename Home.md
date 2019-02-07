@@ -29,3 +29,5 @@ C 68 ; WX 722 ; N D ; B 81 0 674 718 ;
 C 69 ; WX 667 ; N E ; B 86 0 616 718 ;
 C 70 ; WX 611 ; N F ; B 86 0 583 718 ;
 ```
+
+Text leading is the height of a line, from baseline to baseline.  By default it is 120% of the point size, as explained here: https://helpx.adobe.com/incopy/using/leading.html
